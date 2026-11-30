@@ -1,0 +1,104 @@
+/* ==========================================================================
+   WEB UNIVERSE — RESPONSIVE MEDIA QUERIES
+   ========================================================================== */
+
+@media (max-width: 1200px) {
+  .popular-grid,
+  .trending-grid,
+  .websites-grid {
+    grid-template-columns: repeat(3, 1fr);
+  }
+
+  .orbit-story-grid {
+    gap: 2.5rem;
+  }
+}
+
+@media (max-width: 980px) {
+  .nav-links,
+  .nav-actions .lang-selector {
+    display: none;
+  }
+
+  .mobile-menu-btn {
+    display: inline-flex;
+  }
+
+  .orbit-story-grid,
+  .about-grid,
+  .newsletter-card {
+    grid-template-columns: 1fr;
+    gap: 2.5rem;
+  }
+
+  .orbit-sticky-col {
+    position: relative;
+    top: 0;
+  }
+
+  .orbit-stage-card {
+    max-height: 440px;
+  }
+
+  .popular-grid,
+  .trending-grid,
+  .websites-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+
+  .footer-top {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 768px) {
+  .container {
+    padding-inline: 1.25rem;
+  }
+
+  .nav-container {
+    padding: 0.78rem 1.25rem;
+  }
+
+  .hero-orbit-node {
+    display: none;
+  }
+
+  .about-features-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .newsletter-card {
+    padding: 2rem 1.35rem;
+  }
+
+  .newsletter-input-wrap {
+    flex-direction: column;
+  }
+
+  .hgalaxy-card {
+    flex: 0 0 240px;
+  }
+}
+
+@media (max-width: 520px) {
+  .popular-grid,
+  .trending-grid,
+  .websites-grid,
+  .footer-top {
+    grid-template-columns: 1fr;
+  }
+
+  .orbit-stage-card {
+    max-height: 360px;
+  }
+
+  .cat-filter-btn {
+    flex: 1 1 auto;
+    text-align: center;
+  }
+
+  .modal-card {
+    padding: 1.5rem;
+  }
+}
